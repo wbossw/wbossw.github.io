@@ -1,4 +1,4 @@
-\# wbossw | Security Research \& Pentesting
+# wbossw | Security Research \& Pentesting
 
 
 
@@ -10,27 +10,27 @@ Focused on identifying security weaknesses, assessing their real-world impact, a
 
 
 
-\## Areas of Focus
+## Areas of Focus
 
 
 
-\- Web Application Security
+- Web Application Security
 
-\- API Security
+- API Security
 
-\- Web3 \& Smart Contract Security
+- Web3 \& Smart Contract Security
 
-\- Vulnerability Research
+- Vulnerability Research
 
-\- Business Logic Flaws
+- Business Logic Flaws
 
-\- Authentication \& Access Control
+- Authentication \& Access Control
 
-\- Penetration Testing
+- Penetration Testing
 
 
 
-\## Portfolio
+## Portfolio
 
 
 
@@ -42,15 +42,15 @@ Content is available in both English and Spanish.
 
 
 
-\## Website
+## Website
 
 
 
-\[wbossw.github.io](https://wbossw.github.io/)
+[wbossw.github.io](https://wbossw.github.io/)
 
 
 
-\---
+---
 
 
 
