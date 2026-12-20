@@ -1,0 +1,7 @@
+# robots.txt — Hugo Sánchez Zaya (wbossw) — Bug Bounty Hunter & Pentester
+User-agent: *
+Allow: /
+
+# La página de error y su redirección no deben indexarse.
+Disallow: /no-existe/
+Disallow: /en/no-existe/
