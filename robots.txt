@@ -2,6 +2,5 @@
 User-agent: *
 Allow: /
 
-# La página de error y su redirección no deben indexarse.
 Disallow: /no-existe/
 Disallow: /en/no-existe/
